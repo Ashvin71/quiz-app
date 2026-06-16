@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div id="quizScreen">
+      <div class="header">
+        <h1>Frontend Quiz</h1>
+        <div class="progress">
+          <span id="questionCounter">Question 1/5</span>
+          <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+        </div>
+      </div>
+      <h2 id="questionText"></h2>
+      <div id="options" class="options"></div>
+      <button id="nextBtn" class="next-btn" disabled>Next</button>
+    </div>
+    <div id="resultScreen" class="hidden">
+      <h1>Quiz Complete!</h1>
+      <p class="score" id="scoreText"></p>
+      <p id="scoreMsg"></p>
+      <button id="restartBtn" class="next-btn">Restart Quiz</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

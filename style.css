@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #fd746c 0%, #ff9068 100%);
+  padding: 20px;
+}
+
+.app {
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.header h1 {
+  color: #fd746c;
+  margin-bottom: 15px;
+}
+
+.progress {
+  margin-bottom: 20px;
+}
+
+#questionCounter {
+  font-size: 14px;
+  color: #999;
+}
+
+.progress-bar {
+  background: #f1f1f1;
+  border-radius: 10px;
+  height: 8px;
+  margin-top: 8px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  background: #fd746c;
+  height: 100%;
+  width: 20%;
+  border-radius: 10px;
+  transition: width 0.3s;
+}
+
+#questionText {
+  color: #2d3436;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.option {
+  padding: 14px;
+  border: 2px solid #f1f1f1;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 15px;
+}
+
+.option:hover {
+  border-color: #ff9068;
+  background: #fff8f6;
+}
+
+.option.selected {
+  border-color: #fd746c;
+  background: #ffe9e6;
+}
+
+.option.correct {
+  border-color: #00b894;
+  background: #e3fcef;
+}
+
+.option.incorrect {
+  border-color: #d63031;
+  background: #fde9e9;
+}
+
+.next-btn {
+  width: 100%;
+  background: #fd746c;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.next-btn:hover:not(:disabled) {
+  background: #e85a52;
+}
+
+.next-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.hidden {
+  display: none;
+}
+
+#resultScreen {
+  text-align: center;
+}
+
+#resultScreen h1 {
+  color: #fd746c;
+  margin-bottom: 15px;
+}
+
+.score {
+  font-size: 48px;
+  font-weight: 700;
+  color: #2d3436;
+  margin-bottom: 10px;
+}
+
+#scoreMsg {
+  color: #636e72;
+  margin-bottom: 20px;
+}
